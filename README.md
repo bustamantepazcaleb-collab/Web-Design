@@ -1,2 +1,2 @@
 # Web-Design
-It is about Endangered Animals (First Web Page) HTML
+This web is about some endangered animals we have. It is my first web i have made. (HTML)
