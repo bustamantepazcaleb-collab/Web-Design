@@ -1,8 +1,8 @@
 h1 {color : black; text-align: center;font-size:60px; font-family:cursive ;}
 
-body {background-color: lemonchiffon; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+body {background-color: lemonchiffon; font-family:cursive;}
 
-h2 {color: black;text-align: center; font-size: 40px;}
-p {color: black; text-align: center; font-size: 30px;}
+h2 {color: black;text-align: center; font-size: 40px; font-family: cursive;}
+p {color: black; text-align: center; font-size: 30px; font-family: cursive;}
 
-img {height: 300px;width: 450;}
+img {height: 350px; width: 400px;}
